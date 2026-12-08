@@ -1,0 +1,20 @@
+{
+  "name": "easy_jsonrpc",
+  "package": "easy-jsonrpc",
+  "version": "1.0.0",
+  "title": "مكتبة easy_jsonrpc — مكتبة easy_jsonrpc للغة APL للغة APL",
+  "description": "مكتبة easy_jsonrpc للغة APL. كلمات عربية للغة APL تلف حزمة easy_jsonrpc.",
+  "entry": "easy_jsonrpc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "easy-jsonrpc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "easy_jsonrpc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-easy_jsonrpc"
+}
